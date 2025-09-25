@@ -14,3 +14,4 @@ public class Averageofnumbers {
         System.out.println(d1.getAsDouble());
     }
 }
+
