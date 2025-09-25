@@ -10,3 +10,4 @@ public class Sample {
         Integer re=iu1.stream().reduce();
     }
 }
+//?
